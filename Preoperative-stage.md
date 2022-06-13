@@ -18,7 +18,7 @@ The project is required to contain a patient directory in the shape as defined i
 # Initialise projector
 * Loads the specified volume using ITK.
 * Initialises the ITK threshold filter and applies a threshold on the volume directly after loading.
-* Generates a projector and siddon object of the volume within the ITK space.
+* Generates a projector and siddon object of the volume within the [ITK](https://itk.org) space.
 
 # Compute initial pose
 * Uses the rotation matrix supplied in the [pose folder](https://github.com/JHogenboom/VertiGO-Fluoroscopy-Registration/tree/main/Scripts/necessities/pose).
@@ -46,6 +46,8 @@ _For example, if the width and number of samples is set to 10 for both rotation 
 
 # Save DRRs
 * The DRRs are saved [within the patient specific directory](https://github.com/JHogenboom/VertiGO-Fluoroscopy-Registration/tree/main/ExampleData/Patient_alpha/digitally_reconstructed_radiographs%20(output)) for later intraoperative use.
+* The image can be filtered, e.g., an inverse filter, feature enhancement filters using [ITK](https://itk.org), as specified by the ImageFilter in the [configuration file](https://github.com/JHogenboom/VertiGO-FluoroscopyRegistration/blob/df837159f747e0c51a41c04f3fae9a1a8758bcbd/Scripts/RegisterImage.py)
+* The images are saved using [ITK](https://itk.org).
 
 # Save information
 * The path and filename of each DRR is saved accompanied by the corresponding orientation parameters ([as described in the example output data](https://github.com/JHogenboom/VertiGO-Fluoroscopy-Registration/tree/main/ExampleData/Patient_alpha/analyses%20(output))).
