@@ -1,6 +1,6 @@
 # Wiki _guide_
-The framework was set up to operate in two phases:
+This wiki was set up to be in line with the two phases that the framework was designed to operate in:
 * the preoperative stage that achieves dimensional correspondence
 * the intraoperative stage that performs performs image comparison
 
-This wiki will elaborate on the framework using this separation.
+Additionally the wiki contains pages that aid in setting up the framework.
