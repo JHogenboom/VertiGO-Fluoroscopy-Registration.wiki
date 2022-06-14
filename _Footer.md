@@ -3,4 +3,4 @@ This wiki was set up to be in line with the two phases that the framework was de
 * the preoperative stage that achieves dimensional correspondence
 * the intraoperative stage that performs performs image comparison
 
-Additionally the wiki contains pages that aid in setting up the framework.
+Additionally, the wiki contains pages that aid in setting up the framework.
